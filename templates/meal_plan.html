@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+    <title>Meal Planner</title>
+
+    {% load static %}
+
+    <link rel="stylesheet"
+          href="{% static 'style.css' %}">
+
+</head>
+
+<body>
+
+<div class="container">
+
+    <h1>Weekly Meal Planner</h1>
+
+    <table>
+
+        <tr>
+            <th>Day</th>
+            <th>Breakfast</th>
+            <th>Lunch</th>
+            <th>Dinner</th>
+        </tr>
+
+        {% for meal in meals %}
+
+        <tr>
+            <td>{{ meal.day }}</td>
+            <td>{{ meal.breakfast }}</td>
+            <td>{{ meal.lunch }}</td>
+            <td>{{ meal.dinner }}</td>
+        </tr>
+
+        {% endfor %}
+
+    </table>
+
+</div>
+
+</body>
+</html>

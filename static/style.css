@@ -1,0 +1,63 @@
+body{
+    font-family: Arial;
+    background: #f4f4f4;
+}
+
+.container{
+    width: 90%;
+    margin: auto;
+    background: white;
+    padding: 20px;
+    margin-top: 40px;
+    border-radius: 10px;
+}
+
+h1{
+    text-align: center;
+    color: darkgreen;
+}
+
+.btn{
+    background: green;
+    color: white;
+    padding: 10px 15px;
+    text-decoration: none;
+    border-radius: 5px;
+    margin-right: 10px;
+}
+
+table{
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+
+table, th, td{
+    border: 1px solid gray;
+}
+
+th{
+    background: darkgreen;
+    color: white;
+    padding: 10px;
+}
+
+td{
+    padding: 10px;
+}
+
+form input,
+form textarea{
+    width: 100%;
+    padding: 12px;
+    margin-top: 10px;
+}
+
+button{
+    width: 100%;
+    padding: 12px;
+    margin-top: 10px;
+    background: darkgreen;
+    color: white;
+    border: none;
+}
